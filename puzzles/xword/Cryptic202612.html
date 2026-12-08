@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+MIT License
+Copyright (c) 2019 Viresh Ratnakar
+See the full Exolve license notice in exolve-m.js.
+-->
+<link rel="stylesheet" type="text/css" href="exolve/exolve-m.css"/>
+<script src="exolve/exolve-m.js"></script>
+<title>Cryptic 2026-12 by Darren Miller</title>
+
+<style>
+	body {
+		font-family: "Optima", Verdana, sans-serif;
+	}
+	@media print {
+		.extractButton, .checkPuzzleButton, .hintButton {
+		     visibility: hidden;
+		}
+	}
+</style>
+<link rel="stylesheet" type="text/css" href="exolve/dkm-popup.css"/>
+<script src="exolve/dkm-popup.js"></script>
+<script src="exolve/dkm-checker.js"></script>
+<script src="exolve/dkm-extractor.js"></script>
+<script src="exolve/dkm-decode.js"></script>
+</head>
+<body>
+<div id="popupModal" class="modal"></div>
+<div id='scroll-wrapper'><div id="exolve"></div>
+<script>
+
+var puzid = 'dkm-cryptic-202612';
+var exolveanswers = {
+	'A1':	'856e477beff67db9136a1366e83759c930a693d3d3ca8afaed5bb0f8691d3857',
+	'A8':	'3909ac07eb078553ff9c1f3933562d5467d92bd084453278f5efc943b0da0342',
+	'A10':	'1a7f7ab50818f11e7225f124fcbb618f6427c418f1e3cb63683a1e31ea3209f4',
+	'A11':	'c739d6984f9be5f310ff213edc06430715bd3d2ec7c034f93e0770b7bdf08c6d',
+	'A12':	'4f5024d47d80e8cbb3e157c21088facddfa0fc97ef2858fc5c04a8428fd26831',
+	'A13':	'82b2841f86aa98ed8a896cb1e1395925215c7e5777824d495bd2c309540f84fc',
+	'A16':	'1b327e034c1c8c9da26a276376b49b92ef9f087168aaca79a786082b6d056383',
+	'A18':	'2fa29e2abf386cbbf1a0c7574d5bb20b8f3033a1dbc3ac8f3bbb8b0bd83fc7e0',
+	'A19':	'6cfdfabd7fa6e2007fe7acec55785ef67f434dc73fea18190e2aa489ba438334',
+	'A21':	'fc58328925c15e5c3f5f863bde476bcb580883f05009bb02e3000accc090dae7',
+	'A23':	'204b259548672651a9389017111d53e9f38eff30b0ba419e0ea0316853cf39e5',
+	'A24':	'd0d8099f12095292f05bec91459a9fee3c74ffa03d79d3612941c8bb37f2cf90',
+	'D1':	'67e026232daddbbdc85744ed5adee427b1b2b90bdc033a24d97f03dc2e56c6dc',
+	'D2':	'aaa14b589c3d4690672ade19356702bddcf88e2fa1f37fa100cc5523d80bfac1',
+	'D3':	'5bda8bf65418d45fa665f9a23c91fbb79ff73a6c05f37d415f759c3cb1c4839b',
+	'D4':	'7dae7493599fff6775c89e0f086ee797c70121992342bdf9512eb8e76ff96daa',
+	'D5':	'485df5e823f34aa5c2f001b8909eb8a7b65e0610d7bafb0c4045fdd572a9586e',
+	'D6':	'27aa5d5583fcedaf12a5e8a3fb5bfc7a69051f5836ab94888d973044ceb6d2f1',
+	'D7':	'1879f84bfc3e6acfcf1608ef2b4b2ac54830532e82631d6fa04275119a771b9a',
+	'D9':	'533b61cd14fbc61985612dda383613d4eccdd25c2efb23d13bf3bdfb449b2bb9',
+	'D12':	'efe2d7dba8c07822bb36bc524cc326672035c4610d974855125856c494ebd034',
+	'D14':	'dacf3bb06f2ac3186aa78da4b802019b4d49050106e9134239e6fe9ca2dac759',
+	'D15':	'dcad0d7da88380ca5a5762096c1fc8bbfd217ceb33b5f275f92453da7e29c11e',
+	'D17':	'41c5121ba2a7708d8ffc1bcb0be85752d60153da4f2b6c304b8ab9b617e8a4d6',
+	'D18':	'f057a7bb5638e2fd97aa477aa95c6f2fd8f430734e3f4b370221e0c9fcf23951',
+	'D20':	'2ceba4f688260b9c739b5d69588e338e267a0caf3b331bc00a970187446f5716',
+	'D21':	'016a4205584805589e3b0bca2855bc34a5485435c083a7dd62262082e77f0ffc',
+	'D22':	'189275e73229a4ac690159f56fd7675da55d11332d9ef1463d04131fd155313d'
+}
+
+// var hinturl = '../../hints/Cryptic202305_hints.html';
+
+const exolvedata = `
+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
+XEqr3WaRzEmRw8Lq4nHKcvjStbPPWITzLuFw==
+`
+
+function customizeExolve(puz) {
+	if(typeof markedCells !== 'undefined') {
+		markupCells(puz, markedCells, 10, 6, 'darkgreen');
+  	puz.extractButton = addButton(puz, 'Extract cells', getMarkedCells);
+  }
+  if (Object.keys(exolveanswers).length) {
+  	puz.checkPuzzleButton = addButton(puz, 'Check puzzle', checkPuzzle);
+		document.addEventListener('exolve', function (e) {
+			autoCheckPuzzle();
+		});
+	}
+	if(typeof hinturl !== 'undefined') {
+ 		puz.hintButton = addButton(puz, 'Get hints', openHint);
+	}
+	puz.clearArea.after(puz.currClue);
+	puz.resizeCurrClueAndControls = customResizeCurrClueAndControls;
+}
+
+customResizeCurrClueAndControls = function() {
+  const bPos = this.frame.getBoundingClientRect();
+  const gpPos = this.gridPanel.getBoundingClientRect();
+  const width = Math.max(this.maxCurrClueWidth, gpPos.width);
+  const widthPx = width + 'px';
+  this.controlsEtc.style.width = widthPx;
+  this.currClue.style.width = '100%';
+  /** 
+   * We can go from the top of the grid to the top of this.frame, leaving
+   * maybe 4 pixels (and any this.visTop) out.
+   */
+  const maxHeight = Math.max(80, (gpPos.top - bPos.top) - 4 - this.visTop);
+  this.currClue.style.maxHeight = maxHeight + 'px';
+  const ciPos = this.currClueInner.getBoundingClientRect();
+  const minHeight = Math.min(maxHeight, ciPos.height + this.topClueClearance);
+  this.currClue.style.minHeight = minHeight + 'px';
+  const cPos = this.currClue.getBoundingClientRect();
+  this.currClue.style.marginTop = '-' + cPos.height + 'px';
+
+  const gPos = this.gridParent.getBoundingClientRect();
+  const horOffset = (gPos.width >= width) ?
+    gPos.left : ((gpPos.width - width) / 2);
+  this.currClue.style.left = horOffset + 'px';
+}
+
+
+
+function markupCells(p, cells, ht, basewid, labelcolor='') {
+	for(let i=0; i<cells.length; i++) {
+		let coords = p.parseCellLocation(cells[i]);   // [row,col]
+		let wid = (i+1).toString().length*basewid+1;
+		let c = p.addCellText(coords[0], coords[1], (i+1), ht, wid, false, true);
+		c.style['stroke-width'] = 0.4;
+		if(labelcolor) {
+			c.style.stroke = labelcolor;	
+		}
+	}
+	
+	p.cellActivator(0,0); 
+}
+
+function openHint() {
+	if(hinturl) { window.open(hinturl, '_blank'); }
+}
+
+</script>
+<script src="exolve/dkm-exolve-utils.js"></script>
+</div>
+</body>
+</html>
