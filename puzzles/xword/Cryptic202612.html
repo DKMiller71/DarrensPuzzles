@@ -11,7 +11,6 @@ See the full Exolve license notice in exolve-m.js.
 <link rel="stylesheet" type="text/css" href="exolve/exolve-m.css"/>
 <script src="exolve/exolve-m.js"></script>
 <title>Cryptic 2026-12 by Darren Miller</title>
-
 <style>
 	body {
 		font-family: "Optima", Verdana, sans-serif;
@@ -26,7 +25,6 @@ See the full Exolve license notice in exolve-m.js.
 <script src="exolve/dkm-popup.js"></script>
 <script src="exolve/dkm-checker.js"></script>
 <script src="exolve/dkm-extractor.js"></script>
-<script src="exolve/dkm-decode.js"></script>
 </head>
 <body>
 <div id="popupModal" class="modal"></div>
@@ -65,74 +63,7 @@ var exolveanswers = {
 	'D22':	'189275e73229a4ac690159f56fd7675da55d11332d9ef1463d04131fd155313d'
 }
 
-// var hinturl = '../../hints/Cryptic202305_hints.html';
-
-const exolvedata = `
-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
-lzY8Nj8CIHkS2dt81BebIxMaEnJ2U=
-`
+var hinturl = '../../hints/Cryptic202612_hints.html';
 
 function customizeExolve(puz) {
 	if(typeof markedCells !== 'undefined') {
@@ -148,6 +79,7 @@ function customizeExolve(puz) {
 	if(typeof hinturl !== 'undefined') {
  		puz.hintButton = addButton(puz, 'Get hints', openHint);
 	}
+	
 	puz.clearArea.after(puz.currClue);
 	puz.resizeCurrClueAndControls = customResizeCurrClueAndControls;
 }
@@ -177,8 +109,6 @@ customResizeCurrClueAndControls = function() {
   this.currClue.style.left = horOffset + 'px';
 }
 
-
-
 function markupCells(p, cells, ht, basewid, labelcolor='') {
 	for(let i=0; i<cells.length; i++) {
 		let coords = p.parseCellLocation(cells[i]);   // [row,col]
@@ -196,6 +126,85 @@ function markupCells(p, cells, ht, basewid, labelcolor='') {
 function openHint() {
 	if(hinturl) { window.open(hinturl, '_blank'); }
 }
+
+window.addEventListener('load', function () {
+window.puz = createExolve(`
+======REPLACE WITH YOUR PUZZLE BELOW======
+
+exolve-begin
+  exolve-id: dkm-cryptic-202612
+  exolve-title: Cryptic 2026-12
+  exolve-setter: Darren Miller
+  exolve-copyright: 2026 Darren Miller
+  exolve-preamble: 
+  exolve-width: 15
+  exolve-height: 15
+  exolve-credits: testers: kitsovereign, Amy F
+  exolve-option: font-family:inherit
+	exolve-option: color-active:lightyellow
+	exolve-option: color-active-clue:lightyellow
+  exolve-option: color-input:lightblue color-arrow:lightyellow
+  exolve-option: color-light-label-input:white
+  exolve-option: color-light-text-input:white
+  exolve-option: color-overwritten-start:#FFF5EE
+  exolve-option: color-overwritten-end:	#FAF9F6
+  exolve-option: highlight-overwritten-seconds:0.05
+  exolve-option: color-button:blue color-button-hover:lightblue
+  exolve-option: hide-copy-placeholder-buttons
+  exolve-relabel:
+    clear: Clear this word
+    reveal: Show hint for method(s)
+  exolve-grid:
+		. . 0 0 0 0 0 0 0 0 0 0 0 0 .
+		0 . 0 . 0 . 0 . 0 . 0 . 0 . .
+		0 0 0 0 0 0 0 0 0 0 0 0 0 0 .
+		0 . 0 . 0 . 0 . 0 . 0 . 0 . 0
+		0 0 0 0 0 0 0 . 0 0 0 0 0 0 0
+		. . 0 . 0 . . . 0 . 0 . . . 0
+		0 0 0 0 0 . . 0 0 0 0 0 0 0 0
+		0 . 0 . . . 0 . 0 . . . 0 . 0
+		0 0 0 0 0 0 0 0 . . 0 0 0 0 0
+		0 . . . 0 . 0 . . . 0 . 0 . .
+		0 0 0 0 0 0 0 . 0 0 0 0 0 0 0
+		0 . 0 . 0 . 0 . 0 . 0 . 0 . 0
+		. 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		. . 0 . 0 . 0 . 0 . 0 . 0 . 0
+		. 0 0 0 0 0 0 0 0 0 0 0 0 . .
+	exolve-across:
+		1  Butcher chugs free beer. Woman leaves, getting something to eat&nbsp;(12)
+		8  Call for everybody to get to work for everyone shuffling?&nbsp;(3,5,2,4) (14)*
+		10  Man could be included in compensation for design&nbsp;(7)
+		11  Candidate managed drunk&nbsp;(7)
+		12  Injures leaders of military academy in Moscow skirmish&nbsp;(5)
+		13  Reorganizing bulk of paper pile is kind of sweet&nbsp;(5,3) (8)*
+		16  Hard struggle of lady working at hospital set in ancient France&nbsp;(4,4) (8)*
+		18  Search visitor when queen comes in for golf&nbsp;(5)
+		19  Twine wrapped around contents of lunch in cabinet&nbsp;(7)
+		21  They can predict the future with a hollow crystal covered by minerals&nbsp;(7)
+		23  Which person left England to listen to Theodore, replying essentially with enthusiasm?&nbsp;(14)
+		24  Dedicated rapper paid to let loose&nbsp;(12)
+	exolve-down:
+		1  Punctuation bracketing abbreviated list with information indicating impact&nbsp;(9)
+		2  When a blessing, to some degree, makes things possible&nbsp;(7)
+		3  Spooner told boy, &ldquo;Watch!&rdquo; with remorse&nbsp;(5)
+		4  Weapon under thing that smokes loses energy&nbsp;(8)
+		5  Truncated radio call snubbed extremist&nbsp;(7)
+		6  Gathered forty from Rome to get to the top&nbsp;(5)
+		7  A place for pitching part of cheap machinery that&#8217;s used up&nbsp;(4)
+		9  Venus, perhaps naked on top of table, is most extraordinary&nbsp;(6)
+		12  Girl with growing problem holds up man with ill&#8209;will&nbsp;(6)
+		14  Opening performance inspired by beginning of chorus with finale of ballad cut off&nbsp;(9)
+		15  Black repositioned uphill, surrounding white scourge&nbsp;(8)
+		17  Someone who is mean to the clerk blundering, wasting time&nbsp;(7)
+		18  Group demands coin when knight finally takes over for king&nbsp;(7)
+		20  From beginning to end, joke greeting is not cool&nbsp;(5)
+		21  Wild creature regularly infiltrating work camp on island&nbsp;(5)
+		22  Simplifies elements of tests, yet sees a sore spot&nbsp;(4)
+	exolve-end
+
+======REPLACE WITH YOUR PUZZLE ABOVE======
+`);
+})
 
 </script>
 <script src="exolve/dkm-exolve-utils.js"></script>
